@@ -1,32 +1,32 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="680" height="258" viewBox="0 0 680 258" role="img" aria-labelledby="title desc">
 <title id="title">Языки публичных репозиториев hissikly</title>
 <desc id="desc">Снимок на 01.12.2026. 40 публичных репозиториев без форков. Доли по объёму кода в байтах.</desc>
-<path d="M8 1H672V8H679V250H672V257H8V250H1V8H8Z" fill="#151021" stroke="#6d548f"/>
-<g font-family="DejaVu Sans,Arial,sans-serif" font-size="14" fill="#ded0ff">
+<path d="M8 1H672V8H679V250H672V257H8V250H1V8H8Z" fill="#0b1625" stroke="#416a8b"/>
+<g font-family="DejaVu Sans,Arial,sans-serif" font-size="14" fill="#aedfff">
 <text x="22" y="28">Jupyter Notebook</text>
-<rect x="218" y="17" width="340" height="12" fill="#2b2042"/>
-<rect x="218" y="17" width="168.99" height="12" fill="#bda2ef"/>
+<rect x="218" y="17" width="340" height="12" fill="#142e48"/>
+<rect x="218" y="17" width="168.99" height="12" fill="#8dcfff"/>
 <text x="658" y="28" text-anchor="end">49,7%</text>
 <text x="22" y="61">Python</text>
-<rect x="218" y="50" width="340" height="12" fill="#2b2042"/>
-<rect x="218" y="50" width="149.27" height="12" fill="#bda2ef"/>
+<rect x="218" y="50" width="340" height="12" fill="#142e48"/>
+<rect x="218" y="50" width="149.27" height="12" fill="#8dcfff"/>
 <text x="658" y="61" text-anchor="end">43,9%</text>
 <text x="22" y="94">HTML</text>
-<rect x="218" y="83" width="340" height="12" fill="#2b2042"/>
-<rect x="218" y="83" width="13.78" height="12" fill="#bda2ef"/>
+<rect x="218" y="83" width="340" height="12" fill="#142e48"/>
+<rect x="218" y="83" width="13.78" height="12" fill="#8dcfff"/>
 <text x="658" y="94" text-anchor="end">4,1%</text>
 <text x="22" y="127">JavaScript</text>
-<rect x="218" y="116" width="340" height="12" fill="#2b2042"/>
-<rect x="218" y="116" width="4.99" height="12" fill="#bda2ef"/>
+<rect x="218" y="116" width="340" height="12" fill="#142e48"/>
+<rect x="218" y="116" width="4.99" height="12" fill="#8dcfff"/>
 <text x="658" y="127" text-anchor="end">1,5%</text>
 <text x="22" y="160">CSS</text>
-<rect x="218" y="149" width="340" height="12" fill="#2b2042"/>
-<rect x="218" y="149" width="2.02" height="12" fill="#bda2ef"/>
+<rect x="218" y="149" width="340" height="12" fill="#142e48"/>
+<rect x="218" y="149" width="2.02" height="12" fill="#8dcfff"/>
 <text x="658" y="160" text-anchor="end">0,6%</text>
 <text x="22" y="193">Другие</text>
-<rect x="218" y="182" width="340" height="12" fill="#2b2042"/>
-<rect x="218" y="182" width="0.97" height="12" fill="#bda2ef"/>
+<rect x="218" y="182" width="340" height="12" fill="#142e48"/>
+<rect x="218" y="182" width="0.97" height="12" fill="#8dcfff"/>
 <text x="658" y="193" text-anchor="end">0,3%</text>
-<text x="22" y="230" font-size="12" fill="#aa91db">Публичные репозитории · без форков · доля по объёму кода</text>
-<text x="658" y="247" text-anchor="end" font-size="11" fill="#aa91db">01.12.2026</text>
+<text x="22" y="230" font-size="12" fill="#7ba8cf">Публичные репозитории · без форков · доля по объёму кода</text>
+<text x="658" y="247" text-anchor="end" font-size="11" fill="#7ba8cf">01.12.2026</text>
 </g></svg>
