@@ -1,12 +1,12 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" alt="Мария Адюкова — Junior ML Engineer / Data Scientist" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark-9ba2acb17e45.svg"><img src="assets/header-light-3aababc7e732.svg" alt="Мария Адюкова — Junior ML Engineer / Data Scientist" width="100%"></picture>
 
 <p>
-<a href="https://t.me/hissikly"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/telegram-dark.svg"><img src="assets/telegram-light.svg" alt="Telegram"></picture></a>
-<a href="mailto:hissikly@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/email-dark.svg"><img src="assets/email-light.svg" alt="Email"></picture></a>
-<a href="https://kaggle.com/hissie"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/kaggle-dark.svg"><img src="assets/kaggle-light.svg" alt="Kaggle"></picture></a>
+<a href="https://t.me/hissikly"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/telegram-dark-3253ca8544ab.svg"><img src="assets/telegram-light-494c581d0f19.svg" alt="Telegram"></picture></a>
+<a href="mailto:hissikly@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/email-dark-71459eadfc23.svg"><img src="assets/email-light-6ae8452edd1f.svg" alt="Email"></picture></a>
+<a href="https://kaggle.com/hissie"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/kaggle-dark-bc14feae37aa.svg"><img src="assets/kaggle-light-f2820aa71d14.svg" alt="Kaggle"></picture></a>
 </p>
 
-## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-1-dark.svg"><img src="assets/section-1-light.svg" alt="Обо мне"></picture>
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-1-dark-d667f002ef70.svg"><img src="assets/section-1-light-18a2adb259ff.svg" alt="Обо мне"></picture>
 
 Студентка **2 курса Центрального университета** (трек «Искусственный интеллект»), ищу работу **Junior ML Engineer / Junior Data Scientist**. Сильна в анализе данных, генерации признаков, построении моделей и проверке гипотез.
 
@@ -18,15 +18,15 @@
 - CEO проекта [**«Сбрось-ка!»**](https://sbroska.com/) — AI-помощник по питанию; грант и сотрудничество с Т-Банком.
 - Связь: [Telegram @hissikly](https://t.me/hissikly).
 
-## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-2-dark.svg"><img src="assets/section-2-light.svg" alt="Ключевые результаты"></picture>
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-2-dark-9cba85e26c6b.svg"><img src="assets/section-2-light-a36c61875b81.svg" alt="Ключевые результаты"></picture>
 
 <p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/puls-dark.svg"><img src="assets/puls-light.svg" alt="ПУЛЬС MOEX: 1 место"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/fusion-dark.svg"><img src="assets/fusion-light.svg" alt="Data Fusion: 8 место"></picture>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/kryptonite-dark.svg"><img src="assets/kryptonite-light.svg" alt="Криптонит.тембр: 7 место"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/puls-dark-107f3e35e091.svg"><img src="assets/puls-light-6b1166515702.svg" alt="ПУЛЬС MOEX: 1 место"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/fusion-dark-495b72fc77ee.svg"><img src="assets/fusion-light-4c378ae2293d.svg" alt="Data Fusion: 8 место"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/kryptonite-dark-5382a1700d3a.svg"><img src="assets/kryptonite-light-9f3ba6a6b691.svg" alt="Криптонит.тембр: 7 место"></picture>
 </p>
 
-## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-3-dark.svg"><img src="assets/section-3-light.svg" alt="Стек"></picture>
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-3-dark-e21fff55c0c5.svg"><img src="assets/section-3-light-5bce825f5a0c.svg" alt="Стек"></picture>
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
@@ -45,7 +45,7 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-4-dark.svg"><img src="assets/section-4-light.svg" alt="Флагманские проекты"></picture>
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-4-dark-df68ebb42510.svg"><img src="assets/section-4-light-a5b7fbcad4d1.svg" alt="Флагманские проекты"></picture>
 
 | Проект | О чём | Стек | Результат |
 | --- | --- | --- | --- |
@@ -56,7 +56,7 @@
 | [**ПУЛЬС MOEX 2026**](https://github.com/hissikly/moex_liquidity_mvp) | AI/ML для управления ликвидностью срочного рынка. | Python · ML · финмодель | **1 место** + фаст-трек |
 | [**Криптонит.тембр**](https://github.com/hissikly/kryptonite_dataton_2026) | Audio retrieval: поиск похожих аудио по записи клиента. | PyTorch · ECAPA · WavLM | **7 место** · public Precision@K **0.68** |
 
-## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-7-dark.svg"><img src="assets/section-7-light.svg" alt="Другие проекты"></picture>
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-7-dark-3328b533ca40.svg"><img src="assets/section-7-light-da594205160a.svg" alt="Другие проекты"></picture>
 
 | Проект | О чём | Стек |
 | --- | --- | --- |
@@ -71,18 +71,18 @@
 | [**tecnopark_service_miniapp_bot**](https://github.com/hissikly/tecnopark_service_miniapp_bot) | Прототип сервисной подписки для «Технопарка»: тарифы, управление техникой и обращения в поддержку. | JavaScript · React · Telegram Mini App |
 | [**samogon_guide**](https://github.com/hissikly/samogon_guide) | «Медный куб» — интерактивный гайд по домашней дистилляции с AI-чатом (18+). | JavaScript · React · Vite · OpenRouter |
 
-## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-5-dark.svg"><img src="assets/section-5-light.svg" alt="Собственный проект"></picture>
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-5-dark-e72f2a57f901.svg"><img src="assets/section-5-light-0bf6675840d4.svg" alt="Собственный проект"></picture>
 
 **«Сбрось-ка!» — AI-помощник по питанию.** Прорабатываю рекомендации, чат-ассистента и логику продукта. Получили грант на развитие и договорились о сотрудничестве с Т-Банком.
 
-## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-6-dark.svg"><img src="assets/section-6-light.svg" alt="Языки"></picture>
+## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-6-dark-564d2cf8d534.svg"><img src="assets/section-6-light-6907fb5a9c75.svg" alt="Языки"></picture>
 
 <details>
 <summary>Статистика языков на GitHub</summary>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
-  <img alt="Языки публичных репозиториев GitHub — снимок на 01.12.2026" src="assets/languages-light.svg" width="680">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark-1e4a70025c41.svg">
+  <img alt="Языки публичных репозиториев GitHub — снимок на 01.12.2026" src="assets/languages-light-ac9468ea0499.svg" width="680">
 </picture>
 
 </details>
