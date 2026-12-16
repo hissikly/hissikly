@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark-9ba2acb17e45.svg"><img src="assets/header-light-3aababc7e732.svg" alt="Мария Адюкова — Junior ML Engineer / Data Scientist" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark-90a5c4ee2836.svg"><img src="assets/header-light-bee40c227a5a.svg" alt="Мария Адюкова — Middle ML Engineer / Data Scientist" width="100%"></picture>
 
 <p>
 <a href="https://t.me/hissikly"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/telegram-dark-3253ca8544ab.svg"><img src="assets/telegram-light-494c581d0f19.svg" alt="Telegram"></picture></a>
@@ -8,7 +8,7 @@
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-1-dark-d667f002ef70.svg"><img src="assets/section-1-light-18a2adb259ff.svg" alt="Обо мне"></picture>
 
-Студентка **2 курса Центрального университета** (трек «Искусственный интеллект»), ищу работу **Junior ML Engineer / Junior Data Scientist**. Сильна в анализе данных, генерации признаков, построении моделей и проверке гипотез.
+Студентка **2 курса Центрального университета** (трек «Искусственный интеллект»), ищу работу **Middle ML Engineer / Middle Data Scientist**. Сильна в анализе данных, генерации признаков, построении моделей и проверке гипотез.
 
 Есть опыт разработки приложений, проведения исследований и проверки гипотез, большой опыт в командных ML-соревнованиях.
 
@@ -89,4 +89,4 @@
 
 ---
 
-**Открыта к работе Junior ML Engineer / Junior Data Scientist** — задачи с данными, моделями и понятной пользой для продукта.
+**Открыта к работе Middle ML Engineer / Middle Data Scientist** — задачи с данными, моделями и понятной пользой для продукта.
