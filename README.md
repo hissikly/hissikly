@@ -15,7 +15,7 @@
 - Табличный ML, антифрод, компьютерное зрение, retrieval и рекомендации.
 - EDA → генерация признаков → валидация → ансамблирование → анализ ошибок.
 - Разработка приложений и всей AI/ML-части проектов **О!кно** и **Vehicle ReID**.
-- CEO проекта [**«Сбрось-ка!»**](https://sbroska.com/) — AI-помощник по питанию; грант и сотрудничество с Т-Банком.
+- CEO проекта [**«Сбрось-ка!»**](https://sbroska.com/) — мобильный AI-помощник по питанию; грант и сотрудничество с Т-Банком.
 - Связь: [Telegram @hissikly](https://t.me/hissikly).
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="assets/section-2-dark-9cba85e26c6b.svg"><img src="assets/section-2-light-a36c61875b81.svg" alt="Ключевые результаты"></picture>
